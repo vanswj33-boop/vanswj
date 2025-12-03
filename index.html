@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang e="n">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <tittle>Welcome to website - home</tittle>
+        <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">logo / Nama Website</div>
+    <nav>
+        <ul>
+            <li><a href=index.html">Home</a><li>
+            <li><a href=profile.html">Our Profile</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+    </header>
+
+    <main>
+        <section class="Wellcome-section">
+            <h1 id=Greeting-message>HI, Wellcome to Website</h1>
+        </section>
+
+    <section class="headquarter-section">
+        <h2>Our Headquarter</h2>
+        <div class="headquarter-list">
+            <div class="city">Jakarta</div>
+            <div class="city">Bandung</div>
+            <div class="city">Surabaya</div>
+            <div claas="city">Lampung</div>
+        </div>
+    </section>
+
+    <section class="message-us-section">
+        <h2>Messege Us </h2>
+        <div class="Form Container">
+            <form id="message-form">
+                <div class="form-group"></div>
+                    <label for="name">Name</label>
+                    <input type="text" id="name" required>
+                    <span class="error-message" id="nama-error"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+                <span class="error-message" id="email-error"></span>
+            </div>
+
+            <div class="form-group full-width">
+                <label for="message">Message</label>
+                <textarea id="message" rows="4" required></textarea>
+                <span class="error-message" id="message-error"></span>
+            </div>
+
+            <div class="form-actions">
+                <button type="reset">Reset</button>
+                <button type="submit">Send</button>
+            </div>
+            </form>
+
+            <div class="form-result" id="form-result">
+
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Website. All right reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
